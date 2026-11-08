@@ -460,7 +460,7 @@
   // Change data-mw-offer-start on the root element to your actual launch time.
   // A fixed timestamp + six days is shared by all visitors; it never resets.
   var campaignStart=Date.parse(root.getAttribute('data-mw-offer-start'));
-  var campaignEnd=campaignStart+6*24*60*60*1000;
+  var campaignEnd=campaignStart+8*24*60*60*1000;
   var clock=root.querySelector('[data-mw-clock]');
   var clockHeading=root.querySelector('[data-mw-clock-heading]');
   var clockMessage=root.querySelector('[data-mw-clock-message]');
